@@ -1,0 +1,9 @@
+{% extends 'stamps/base.html' %}
+{% block content %}
+<h1>{{ title }}</h1>
+<form method="post" {% if multipart %}enctype="multipart/form-data"{% endif %}>
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit">{{ button }}</button>
+</form>
+{% endblock %}
