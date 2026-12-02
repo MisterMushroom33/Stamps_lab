@@ -4,3 +4,5 @@ __pycache__/
 db.sqlite3
 data_files/*
 !data_files/.gitkeep
+ok.xml
+bad.json
